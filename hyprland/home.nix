@@ -8,7 +8,7 @@
       include themes/noctalia.conf
     '';
     settings = {
-      background_opacity = "0.4";
+      # background_opacity = "0.4";
       shell_integration = "no-cursor";
       cursor_shape = "block";
       cursor_shape_unfocused = "hollow";
