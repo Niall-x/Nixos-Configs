@@ -13,7 +13,7 @@
     discord
     spotify
     zed-editor
-    onlyoffice
+    onlyoffice-desktopeditors
     darktable
     claude-code
   ];
