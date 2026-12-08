@@ -25,10 +25,6 @@
     enable = true;
   };
 
-  programs.yazi = {
-    enable = true;
-  };
-
   programs.cava = {
     enable = true;
   };
