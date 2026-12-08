@@ -25,7 +25,7 @@
 
   # Gnome settings for specifying GTK theme (requires programs.dconf.enable = true)
   dconf.settings."org/gnome/desktop/interface" = {
-    gtk-theme = "adw-gtk3";
+    gtk-theme = "adw-gtk3-dark";
     color-scheme = "prefer-dark"; # or prefer-light
   };
 
