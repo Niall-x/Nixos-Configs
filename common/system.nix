@@ -35,7 +35,7 @@
   programs.fish.enable = true;
 
   i18n.defaultLocale = "en_GB.UTF-8";
-  time.timeZone = "Europe/London";
+  services.automatic-timezoned.enable = true;
 
   hardware.graphics.enable = true;
 
