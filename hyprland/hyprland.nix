@@ -71,9 +71,7 @@
     inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
     libheif
     libheif.out
-    loupe
     btop
-    mission-center
     xdg-user-dirs
     bibata-cursors
     adw-gtk3
