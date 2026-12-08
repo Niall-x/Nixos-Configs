@@ -10,6 +10,7 @@
     nextcloud-client
     localsend
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    libreoffice
     discord
     spotify
     zed-editor
