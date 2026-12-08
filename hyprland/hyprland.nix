@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
   boot = {
@@ -30,6 +30,9 @@
     recommendedServices.enable = true;
   };
 
+  # For trash and remote folder support in file browser
+  services.gvfs.enable = true;
+
   fonts.packages = with pkgs; [
     google-fonts
     nerd-fonts.hack
@@ -52,23 +55,6 @@
   # Services to keep nextcloud client loggedin for nautilus
   services.gnome.gnome-keyring.enable = true;
 
-  # Nautlius file browser settings
-  services.gvfs.enable = true;
-  services.udisks2.enable = true;
-  nixpkgs.overlays = [
-    (final: prev: {
-      nautilus = prev.nautilus.overrideAttrs (nprev: {
-        buildInputs =
-          nprev.buildInputs
-          ++ (with pkgs.gst_all_1; [
-            gst-plugins-good
-            gst-plugins-bad
-          ]);
-      });
-    })
-  ];
-  environment.pathsToLink = [ "share/thumbnailers" ];
-
   services.flatpak.enable = true;
   systemd.services.flatpak-repo = {
     wantedBy = [ "multi-user.target" ];
@@ -82,7 +68,7 @@
     # Desktop Hyprland
     kitty
     neovim
-    nautilus
+    inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
     libheif
     libheif.out
     loupe
