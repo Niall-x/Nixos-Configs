@@ -41,10 +41,9 @@
     noto-fonts-color-emoji
   ];
 
-  #UPDATE ROBOTO TO GOOGLE SANS FLEX WHEN AVAILABLE IN GOOGLE FONTS PACKAGE
   fonts.fontconfig.defaultFonts = {
     monospace = [ "Hack Nerd Font Mono" "Noto Sans Mono" "Noto Color Emoji" ];
-    sansSerif = [ "Roboto flex" "Noto Sans" "Noto Color Emoji" ];
+    sansSerif = [ "Google Sans Flex" "Noto Sans" "Noto Color Emoji" ];
     serif     = [ "Newsreader" "Noto Serif" "Noto Color Emoji" ];
     emoji     = [ "Noto Color Emoji" ];
   };
