@@ -38,7 +38,7 @@ local browser     = "zen"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 --
--- hl.on("hyprland.start", function () 
+-- hl.on("hyprland.start", function ()
 --   hl.exec_cmd(terminal)
 --   hl.exec_cmd("nm-applet")
 --   hl.exec_cmd("waybar & hyprpaper & firefox")
@@ -134,7 +134,7 @@ hl.config({
         gaps_out = 20,
 
         border_size = 2,
-        
+
 --- commented out default colours for noctalia
 --        col = {
 --            active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
@@ -309,6 +309,10 @@ hl.bind(mainMod .. "+Space", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
 hl.bind(mainMod .. "+S", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
 hl.bind(mainMod .. "+comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
 hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher"))
+hl.bind("Print", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd(ipc .. "screenshot-fullscreen"))
+hl.bind("ALT + Print", hl.dsp.exec_cmd(ipc .. "screenshot-window"))
+hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd(ipc .. "screenshot-annotate"))
 
 -- Noctalia Media keys
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ipc .. "volume-up"),        { locked = true, repeating = true })
@@ -323,9 +327,6 @@ hl.window_rule({
     float = true,
     size = { 1080, 920 },
 })
-
--- grim slurp screehsot tools bind
-hl.bind("Print", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy'))
 
 -- End of Noctalia Keybinds --
 

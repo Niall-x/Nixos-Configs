@@ -74,9 +74,6 @@
     xdg-user-dirs
     bibata-cursors
     adw-gtk3
-    grim
-    slurp
-    wl-clipboard
     seahorse
   ];
 
