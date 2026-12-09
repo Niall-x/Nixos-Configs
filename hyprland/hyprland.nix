@@ -4,10 +4,8 @@
   boot = {
     plymouth = {
       enable = true;
-      theme = "splash";
-      themePackages = with pkgs; [
-        (adi1090x-plymouth-themes.override { selected_themes = [ "splash" ]; })
-      ];
+      theme = "breeze";
+      logo = "${pkgs.nixos-icons}/share/icons/hicolor/128x128/apps/nix-snowflake-white.png";
     };
     consoleLogLevel = 3;
     kernelParams = [
