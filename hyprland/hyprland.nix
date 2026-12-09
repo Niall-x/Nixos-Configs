@@ -84,7 +84,6 @@
     libheif
     libheif.out
     btop
-    xdg-user-dirs
     bibata-cursors
     adw-gtk3
     seahorse

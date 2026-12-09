@@ -1,4 +1,4 @@
-{ hostname, ... }:
+{ hostname, config, ... }:
 
 {
   # Kitty terminal settings including importing noctalia colours
@@ -21,6 +21,22 @@
       confirm_os_window_close = "0";
       font_family = "Hack Nerd Font Mono";
     };
+  };
+
+  xdg.userDirs = {
+    enable = true;
+    createDirectories = true;
+    # Used Directories
+    documents = "${config.home.homeDirectory}/Documents";
+    download  = "${config.home.homeDirectory}/Downloads";
+    pictures  = "${config.home.homeDirectory}/Pictures";
+    projects  = "${config.home.homeDirectory}/Projects";
+    # Unused Directories
+    desktop     = null;
+    music       = null;
+    videos      = null;
+    publicShare = null;
+    templates   = null;
   };
 
   # Gnome settings for specifying GTK theme (requires programs.dconf.enable = true)
