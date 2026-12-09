@@ -18,7 +18,6 @@
 
   # Enable fingerprint reader and ly compatibility
   services.fprintd.enable = true;
-  security.pam.services.ly.fprintAuth = true;
 
   # Firmware updating service
   services.fwupd.enable = true;

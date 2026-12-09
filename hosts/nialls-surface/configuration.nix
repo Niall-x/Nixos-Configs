@@ -13,7 +13,7 @@
   networking.hostName = "nialls-surface";
 
   # common.nix turns these on unconditionally — force them off here
-  services.displayManager.ly.enable = lib.mkForce false;
+  services.displayManager.noctalia-greeter.enable = lib.mkForce false;
   programs.hyprland.enable = lib.mkForce false;
   programs.noctalia.enable = lib.mkForce false;
 

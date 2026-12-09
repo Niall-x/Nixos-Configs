@@ -16,8 +16,6 @@
     loader.timeout = 0;
   };
 
-  services.displayManager.ly.enable = true;
-
   programs.hyprland = {
     enable = true;
     withUWSM = true;
@@ -27,6 +25,23 @@
     enable = true;
     recommendedServices.enable = true;
   };
+
+  services.displayManager.noctalia-greeter = {
+    enable = true;
+    passwordlessSyncUsers = [ "niall" ];
+    settings = {
+      cursor.size = 24;
+      keyboard.layout = "us";
+      auth.allow_empty_password = true;
+      appearance.hide_logo = true;
+    };
+    cursorTheme = {
+      package = pkgs.bibata-cursors;
+      name = "Bibata-Modern-Classic";
+    };
+  };
+  # Current limitation with greeter causes tty to flash on login and shutdown. temp fix remove if possible
+  environment.sessionVariables.UWSM_SILENT_START = "2";
 
   # For trash and remote folder support in file browser
   services.gvfs.enable = true;
