@@ -40,7 +40,7 @@
       name = "Bibata-Modern-Classic";
     };
   };
-  # Current limitation with greeter causes tty to flash on login and shutdown. temp fix remove if possible
+  # Transition between greeter and WM is not seamless, temp fix to hide tty. remove later if fixed
   environment.sessionVariables.UWSM_SILENT_START = "2";
 
   # For trash and remote folder support in file browser
