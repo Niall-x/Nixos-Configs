@@ -25,6 +25,8 @@ files = ["umbriel-monitors.toml", "noctalia.toml"]
 #
 [general]
 autostart = ["noctalia"]
+xwayland_native_resolution = true
+
 # xwayland = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
 # xwayland_native_resolution = true
