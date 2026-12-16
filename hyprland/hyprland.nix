@@ -1,6 +1,8 @@
 { pkgs, inputs, ... }:
 
 {
+  imports = [ inputs.luciole.nixosModules.default ];
+
   boot = {
     plymouth = {
       enable = true;
@@ -14,16 +16,6 @@
       "rd.systemd.show_status=auto"
     ];
     loader.timeout = 0;
-  };
-
-  programs.hyprland = {
-    enable = true;
-    withUWSM = true;
-  };
-
-  programs.noctalia = {
-    enable = true;
-    recommendedServices.enable = true;
   };
 
   services.displayManager.noctalia-greeter = {
@@ -43,7 +35,17 @@
   # Transition between greeter and WM is not seamless, temp fix to hide tty. remove later if fixed
   environment.sessionVariables.UWSM_SILENT_START = "2";
 
-  # For trash and remote folder support in file browser
+  programs.hyprland = {
+    enable = true;
+    withUWSM = true;
+  };
+
+  programs.noctalia = {
+    enable = true;
+    recommendedServices.enable = true;
+  };
+
+  programs.luciole.enable = true;
   services.gvfs.enable = true;
 
   fonts.packages = with pkgs; [
@@ -80,9 +82,6 @@
     # Desktop Hyprland
     kitty
     neovim
-    inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
-    libheif
-    libheif.out
     btop
     bibata-cursors
     adw-gtk3

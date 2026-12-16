@@ -6,7 +6,7 @@
   imports = [
     ./hardware-configuration.nix
     ../../common
-    ../../hyprland
+    ../../umbriel
     inputs.esp32-ir-remote.nixosModules.default
 
     # Implemented fix for steam vr popup. check nixos steam vr docs to see if fixed
