@@ -5,3 +5,5 @@ scale = 1.5
 vrr = "always"
 hdr = "on"
 bit_depth = 10
+
+workspace_axis = "horizontal"

@@ -81,9 +81,17 @@ autostart = ["noctalia"]
 # Appearance
 # Blur uses a smaller radius than the built-in default.
 # https://docs.noctalia.dev/umbriel/appearance/
-#
-[appearance.blur]
-radius = 3
+
+[appearance]
+border_width = 2
+corner_radius = 10
+
+# Makes hint on moving windows invisible. will prob have an option to just disable at some point
+[colors]
+insert_hint = "#00000000"
+
+# [appearance.blur]
+# radius = 3
 
 # Applications using ext_background_effect_v1 ask for blur on their own surface.
 # Set to false to ignore their requests by default; window rules can override it.
@@ -173,11 +181,12 @@ radius = 3
 #
 [input.keyboard]
 numlock_toggle = true
+options = "caps:escape"
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
 [input.focus]
-follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
+follows_mouse = "always" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
 hover_raises = false # Hover focuses only; clicks and keybinds raise.
 hover_raise_delay_ms = 500 # Focus immediately, raise after staying over a window for 500 ms.
 refocus_raises = false # Refocused windows (workspace/output switches, unfocusing layers, etc) only focus and do not raise the window.
@@ -224,11 +233,14 @@ hide_on_touch = true
 [keybinds]
 
 # Applications and session
-"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+Q" = { action = "spawn kitty", repeat = false }
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+C" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = false }
+"Mod+B" = { action = "spawn zen", repeat = false }
+"Mod+Z" = { action = "spawn zeditor", repeat = false }
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.

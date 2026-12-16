@@ -6,7 +6,7 @@
   imports = [
     ./hardware-configuration.nix
     ../../common
-    ../../hyprland
+    ../../umbriel
     inputs.nixos-hardware.nixosModules.framework-13-7040-amd
   ];
 
