@@ -17,7 +17,7 @@
 
 do
     local home = os.getenv("HOME")
-    dofile(home .. "/.config/hypr/monitors.lua")
+    pcall(dofile, home .. "/.config/hypr/monitors.lua")
 end
 
 ---------------------

@@ -47,8 +47,8 @@
 
   xdg.configFile."umbriel/config.toml".source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/umbriel/config.toml";
 
-  xdg.configFile."umbriel/umbriel-monitor.toml" = lib.mkIf (builtins.pathExists ../hosts/${hostname}/umbriel-monitor.toml) {
-    source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/hosts/${hostname}/umbriel-monitor.toml";
+  xdg.configFile."umbriel/umbriel-monitors.toml" = lib.mkIf (builtins.pathExists ../hosts/${hostname}/monitor-configs/umbriel-monitors.toml) {
+    source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/hosts/${hostname}/monitor-configs/umbriel-monitors.toml";
   };
 
 }

@@ -1,4 +1,4 @@
-{ hostname, config, ... }:
+{ hostname, config, lib, ... }:
 
 {
   # Kitty terminal settings including importing noctalia colours
@@ -45,9 +45,13 @@
     color-scheme = "prefer-dark"; # or prefer-light
   };
 
-  # Symlink for hyprland.lua and respective monitors.lua
-  xdg.configFile."hypr/hyprland.lua".source = ./hyprland.lua;
-  xdg.configFile."hypr/monitors.lua".source = ../hosts/${hostname}/monitors.lua;
+  # Live-editable main config (symlink straight to /etc/nixos)
+  xdg.configFile."hypr/hyprland.lua".source =
+    config.lib.file.mkOutOfStoreSymlink "/etc/nixos/hyprland/hyprland.lua";
+  # Per-host monitors, only linked if the host has one
+  xdg.configFile."hypr/monitors.lua" = lib.mkIf (builtins.pathExists ../hosts/${hostname}/monitor-configs/hyprland-monitors.lua) {
+    source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/hosts/${hostname}/monitor-configs/hyprland-monitors.lua";
+  };
 
   # Small script for running hyprctl reload when noctalia has changed wallpaper for instant hyrpland color changing
   xdg.configFile."noctalia/hooks.toml".text = ''
