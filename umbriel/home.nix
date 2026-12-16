@@ -1,4 +1,4 @@
-{ hostname, config, ... }:
+{ hostname, config, lib, ... }:
 
 {
   # Kitty terminal settings including importing noctalia colours
@@ -46,5 +46,9 @@
   };
 
   xdg.configFile."umbriel/config.toml".source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/umbriel/config.toml";
+
+  xdg.configFile."umbriel/umbriel-monitor.toml" = lib.mkIf (builtins.pathExists ../hosts/${hostname}/umbriel-monitor.toml) {
+    source = config.lib.file.mkOutOfStoreSymlink "/etc/nixos/hosts/${hostname}/umbriel-monitor.toml";
+  };
 
 }

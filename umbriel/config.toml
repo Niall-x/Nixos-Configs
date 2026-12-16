@@ -16,7 +16,7 @@
 files = []
 
 [include.optional]
-files = []
+files = ["umbriel-monitor.toml", "noctalia.toml"]
 
 # ==============================================================================
 # General
