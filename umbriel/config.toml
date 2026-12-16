@@ -176,11 +176,21 @@ numlock_toggle = true
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
-# [input.focus]
-# follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
-# hover_raises = false # Hover focuses only; clicks and keybinds raise.
-# hover_raise_delay_ms = 500 # Focus immediately, raise after staying over a window for 500 ms.
-# refocus_raises = false # Refocused windows (workspace/output switches, unfocusing layers, etc) only focus and do not raise the window.
+[input.focus]
+follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
+hover_raises = false # Hover focuses only; clicks and keybinds raise.
+hover_raise_delay_ms = 500 # Focus immediately, raise after staying over a window for 500 ms.
+refocus_raises = false # Refocused windows (workspace/output switches, unfocusing layers, etc) only focus and do not raise the window.
+
+[input.cursor]
+theme = "Bibata-Modern-Classic"
+size = 24
+hardware_cursor = true
+follows_focus = false
+warp_on_open = false
+hide_when_typing = false
+hide_timeout_ms = 0
+hide_on_touch = true
 
 # Confine touch input to one display.
 #
@@ -215,7 +225,7 @@ numlock_toggle = true
 
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
-"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
@@ -313,9 +323,9 @@ numlock_toggle = true
 "Mod+Shift+8" = "window-move-to-workspace --index 8"
 "Mod+Shift+9" = "window-move-to-workspace --index 9"
 # Scratchpad
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Space" = "scratchpad-toggle"
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+Shift+S" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+S" = "scratchpad-toggle"
+"Mod+Ctrl+S" = { action = "window-restore-from-scratchpad", repeat = false }
 "Mod+Tab" = "scratchpad-focus-next"
 
 # ==============================================================================
@@ -334,6 +344,10 @@ new_exits_fullscreen = []  # "tiled", "floating", "pinned", "all", or an array s
 # normal layout maximize; "edges" fills the usable area without struts, gaps,
 # or borders. The window-toggle-maximize action is unaffected.
 # client_maximize = "column"
+
+[layout.dwindle]
+preserve_split = true
+new_toward_cursor = true
 
 [layout.stacking]
 # drop_zones = false # Disable edge and corner drop zones when dragging in the stacking layout.
