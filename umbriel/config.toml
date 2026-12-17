@@ -209,6 +209,9 @@ hide_on_touch = true
 # enabled = true
 # map_to_output = "eDP-1"
 
+[input.touchpad]
+natural_scroll = false
+
 # Touchpad swipes per finger count and direction: "workspaces", "overview",
 # "overview_spread", or "none". https://docs.noctalia.dev/umbriel/input/#touchpad-gestures
 #
