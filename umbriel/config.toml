@@ -246,6 +246,7 @@ natural_scroll = true
 "Mod+E" = { action = "spawn luciole", repeat = false }
 "Mod+B" = { action = "spawn zen", repeat = false }
 "Mod+Z" = { action = "spawn zeditor", repeat = false }
+"Mod+slash" = "cheatsheet-toggle"
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
