@@ -1,0 +1,6 @@
+[output."BOE 0x0BCA Unknown"]
+mode = "2256x1504@60"
+position = [0,0]
+scale = 1.5
+
+workspace_axis = "horizontal"
