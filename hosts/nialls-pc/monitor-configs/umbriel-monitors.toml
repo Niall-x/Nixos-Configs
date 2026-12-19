@@ -3,7 +3,7 @@ mode = "3840x2160@120"
 position = [0,0]
 scale = 1.5
 vrr = "always"
-hdr = "on"
+hdr = "fullscreen"
 bit_depth = 10
 
 workspace_axis = "horizontal"

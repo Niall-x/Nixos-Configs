@@ -248,6 +248,12 @@ natural_scroll = true
 "Mod+Z" = { action = "spawn zeditor", repeat = false }
 "Mod+slash" = "cheatsheet-toggle"
 
+# Tools
+"Print" = { action = "spawn noctalia msg screenshot-region --directory /home/niall/Pictures/Screenshots", repeat = false }
+"Shift+Print" = { action = "spawn noctalia msg screenshot-fullscreen --directory /home/niall/Pictures/Screenshots", repeat = false }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-window --directory /home/niall/Pictures/Screenshots", repeat = false }
+"Mod+Print" = { action = "spawn noctalia msg screenshot-annotate --directory /home/niall/Pictures/Screenshots", repeat = false }
+
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
 # https://docs.noctalia.dev/noctalia/compositor-settings/umbriel

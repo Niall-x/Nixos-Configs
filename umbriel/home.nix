@@ -31,6 +31,7 @@
     download  = "${config.home.homeDirectory}/Downloads";
     pictures  = "${config.home.homeDirectory}/Pictures";
     projects  = "${config.home.homeDirectory}/Projects";
+    extraConfig.SCREENSHOTS = "${config.home.homeDirectory}/Pictures/Screenshots";
     # Unused Directories
     desktop     = null;
     music       = null;
