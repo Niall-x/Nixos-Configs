@@ -86,6 +86,7 @@
     bibata-cursors
     adw-gtk3
     seahorse
+    wl-clipboard
   ];
 
 }
