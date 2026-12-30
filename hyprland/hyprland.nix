@@ -49,17 +49,18 @@
   services.gvfs.enable = true;
 
   fonts.packages = with pkgs; [
-    google-fonts
+    (google-fonts.override { fonts = [ "Google Sans Flex" "Newsreader" ]; })
     nerd-fonts.hack
+    noto-fonts
     noto-fonts-cjk-sans
     noto-fonts-cjk-serif
     noto-fonts-color-emoji
   ];
 
   fonts.fontconfig.defaultFonts = {
-    monospace = [ "Hack Nerd Font Mono" "Noto Sans Mono" "Noto Color Emoji" ];
-    sansSerif = [ "Google Sans Flex" "Noto Sans" "Noto Color Emoji" ];
-    serif     = [ "Newsreader" "Noto Serif" "Noto Color Emoji" ];
+    monospace = [ "Hack Nerd Font Mono" "Noto Sans Mono" "Noto Sans Mono CJK JP" "Noto Color Emoji" ];
+    sansSerif = [ "Google Sans Flex" "Noto Sans" "Noto Sans CJK JP" "Noto Color Emoji" ];
+    serif     = [ "Newsreader" "Noto Serif" "Noto Serif CJK JP" "Noto Color Emoji" ];
     emoji     = [ "Noto Color Emoji" ];
   };
 
